@@ -1,4 +1,4 @@
-Welcome to the SandID wiki, a collection of information about this project.
+Welcome to the SandID wiki, a collection of information about SandID.
 
 This wiki is open to editing by any member of the SandID community with a GitHub account.
 
