@@ -1,1 +1,1 @@
-* [stretchr/testify](https://github.com/stretchr/testify): It provides a guarantee for this framework can serve properly.
+* [stretchr/testify](https://github.com/stretchr/testify): It provides a guarantee for SandID can serve properly.
